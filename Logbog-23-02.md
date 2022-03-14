@@ -5,5 +5,5 @@
 None
 
 ### Agenda:
-Project idea was created.
+Project idea was created. Group- and supervisor contract was reviewed and accepted. (Courtesy of Henrik) 
 
