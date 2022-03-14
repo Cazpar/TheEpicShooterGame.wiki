@@ -1,9 +1,9 @@
-# Mødetid og sted: 
+# Time and Place:
 16:00 - Discord
 
-## Fraværende: 
-Ingen
+## Absent: 
+None
 
-### Dagsorden:
-Projektforslag blev udarbejdet og snakket igennem
+### Agenda:
+Project idea was created.
 
