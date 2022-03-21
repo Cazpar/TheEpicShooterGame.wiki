@@ -1,5 +1,5 @@
 # Table of Contents
-[Home](/Home)
+[Home](Home.md)
 
 [1.Log](Log1.md)
 
