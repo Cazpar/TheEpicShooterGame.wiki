@@ -1,5 +1,5 @@
 # Time and Place:
-12:00-16:00 - SDU
+04/03 - 12:00-16:00 - SDU
 
 ## Absent: 
 Casper, Emil (Joined the meeting on discord later because he overslept)

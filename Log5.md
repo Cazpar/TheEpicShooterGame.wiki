@@ -1,5 +1,5 @@
 # Time and Place:
-10:00-14:00 - SDU
+07/03 - 10:00-14:00 - SDU
 
 ## Absent: 
 Kasper and Pernille.

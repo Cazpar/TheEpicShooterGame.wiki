@@ -1,5 +1,5 @@
 # Time and Place:
-10:00-11:30 - SDU
+14/03 - 10:00-11:30 - SDU
 
 ## Absent: 
 Casper, Emil, Pernille
